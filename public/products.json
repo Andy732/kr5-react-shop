@@ -1,0 +1,102 @@
+[
+  {
+    "id": "marshrut",
+    "title": "Термокружка «Маршрут»",
+    "category": "Отдых",
+    "price": 1290,
+    "isAvailable": true,
+    "description": "Стальная кружка с крышкой для кофе в дороге.",
+    "details": "Сталь, 450 мл",
+    "image": "images/marshrut.jpg"
+  },
+  {
+    "id": "tihiy-vecher",
+    "title": "Лампа «Тихий вечер»",
+    "category": "Дом",
+    "price": 2490,
+    "isAvailable": true,
+    "description": "Настольная лампа с мягким светом для чтения.",
+    "details": "Металл, 32 см",
+    "image": "images/tihiy-vecher.jpg"
+  },
+  {
+    "id": "poryadok",
+    "title": "Органайзер «Порядок»",
+    "category": "Дом",
+    "price": 890,
+    "isAvailable": true,
+    "description": "Три отделения для рабочего стола и мелочей.",
+    "details": "Бамбук, 24 × 12 см",
+    "image": "images/poryadok.jpg"
+  },
+  {
+    "id": "teplo",
+    "title": "Плед «Тепло»",
+    "category": "Текстиль",
+    "price": 1790,
+    "isAvailable": true,
+    "description": "Лёгкий хлопковый плед для дивана или террасы.",
+    "details": "Хлопок, 130 × 170 см",
+    "image": "images/teplo.jpg"
+  },
+  {
+    "id": "list",
+    "title": "Корзина «Лист»",
+    "category": "Текстиль",
+    "price": 990,
+    "isAvailable": true,
+    "description": "Мягкая складная корзина для хранения вещей.",
+    "details": "Ткань, 28 × 24 см",
+    "image": "images/list.jpg"
+  },
+  {
+    "id": "utro",
+    "title": "Миска «Утро»",
+    "category": "Кухня",
+    "price": 590,
+    "isAvailable": true,
+    "description": "Керамическая миска для каши, фруктов или салата.",
+    "details": "Керамика, 550 мл",
+    "image": "images/utro.jpg"
+  },
+  {
+    "id": "kaplya",
+    "title": "Бутылка «Капля»",
+    "category": "Отдых",
+    "price": 790,
+    "isAvailable": false,
+    "description": "Стеклянная бутылка с завинчивающейся крышкой.",
+    "details": "Стекло, 600 мл",
+    "image": "images/kaplya.jpg"
+  },
+  {
+    "id": "piknik",
+    "title": "Сумка «Пикник»",
+    "category": "Отдых",
+    "price": 1590,
+    "isAvailable": true,
+    "description": "Вместительная сумка для прогулок и выездов на природу.",
+    "details": "Плотный хлопок, 18 л",
+    "image": "images/piknik.jpg"
+  },
+  {
+    "id": "myata",
+    "title": "Набор «Мята»",
+    "category": "Кухня",
+    "price": 690,
+    "isAvailable": true,
+    "description": "Лопатка и ложка для посуды с деликатным покрытием.",
+    "details": "Силикон и дерево, 2 предмета",
+    "image": "images/myata.jpg"
+  },
+  {
+    "id": "pesok",
+    "title": "Подушка «Песок»",
+    "category": "Текстиль",
+    "price": 1190,
+    "isAvailable": false,
+    "description": "Декоративная подушка со съёмной наволочкой.",
+    "details": "Хлопок, 40 × 40 см",
+    "image": "images/pesok.jpg"
+  }
+]
