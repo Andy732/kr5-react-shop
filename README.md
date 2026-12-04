@@ -15,6 +15,10 @@ npm run dev
 
 Открыть локальный адрес, который покажет Vite. Для проверки итоговой сборки выполнить `npm run build`, затем `npm run preview`.
 
+## GitHub Pages
+
+Сайт доступен по адресу [andy732.github.io/kr5-react-shop](https://andy732.github.io/kr5-react-shop/). При изменениях в ветке `main` GitHub Actions собирает проект Vite и публикует содержимое `dist/`. Источник публикации в настройках Pages — GitHub Actions.
+
 ## Структура
 
 | Путь | Назначение |
